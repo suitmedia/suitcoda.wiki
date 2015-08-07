@@ -71,3 +71,4 @@ suitcoda Roadmap
     - Utilize SenSEO
     - Check for robot.txt
     - Check for xml-sitemap
+* Add SEO checker testing module
