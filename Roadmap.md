@@ -40,12 +40,10 @@ suitcoda Roadmap
 * New admin template
 * Links checker module
     - Utilize W3C link checker
-* Add Link checker testing module
 * Performance checker module
     - Utilize google pagespeed
     - Utilize yslow
     - Utilize redbot
-* Add Performance checker testing module
 
 
 1.0.0-dev3
@@ -55,12 +53,10 @@ suitcoda Roadmap
     - Add HTML validation
     - Add CSS validation
     - ADD JS validation
-* Add Code quality testing module
 * Social media checker module
     - Open graph implementation
     - Twitter cards implementation
     - Facebook insight implementation
-* Add Social media checker module
 
 
 1.0.0-dev4
@@ -71,4 +67,3 @@ suitcoda Roadmap
     - Utilize SenSEO
     - Check for robot.txt
     - Check for xml-sitemap
-* Add SEO checker testing module
