@@ -32,6 +32,10 @@ suitcoda Roadmap
 * Webcrawler module
 * Add contribution guide
 * Update readme.md
+* Add support library
+    - Illuminate HTML/Form
+    - Debugbar
+    - Captcha
 
 
 1.0.0-dev2
