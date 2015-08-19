@@ -14,16 +14,16 @@ Casper Roadmap
 ----------
 
 * [ ] Add HTML Lint
-    - [ ] Syntax Checking by W3
-    - [ ] Favicon 
+    - [x] Syntax Checking by W3
+    - [x] Favicon 
     - [ ] Aria Landmark 
     - [ ] Image with No Alt Text
     - [ ] Meta Tag
     - [ ] i18n
-    - [ ] Title Tag
-    - [ ] Header Tag 
-    - [ ] Footer Tag 
-    - [ ] Script Tag 
+    - [x] Title Tag
+    - [x] Header Tag 
+    - [x] Footer Tag 
+    - [x] Script Tag 
 * [ ] Add CSS Lint
 * [ ] Add JS Lint
 
