@@ -13,13 +13,13 @@ Casper Roadmap
 1.0.0-dev1
 ----------
 
-* [ ] Add HTML Lint
+* [x] Add HTML Lint
     - [x] Syntax Checking by W3
     - [x] Favicon 
-    - [ ] Aria Landmark 
-    - [ ] Image with No Alt Text
-    - [ ] Meta Tag
-    - [ ] i18n
+    - [x] Aria Landmark 
+    - [x] Image with No Alt Text
+    - [x] Meta Tag
+    - [x] i18n
     - [x] Title Tag
     - [x] Header Tag 
     - [x] Footer Tag 
