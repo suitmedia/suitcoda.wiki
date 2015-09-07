@@ -26,6 +26,7 @@ Horseman Roadmap
     - [x] Script Tag 
 * [x] Add CSS Lint
 * [x] Add JS Lint
+* [ ] Add Social Media Meta Tag Checking
 * [ ] Make documentation for backend
 
 
