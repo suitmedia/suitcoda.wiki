@@ -24,8 +24,8 @@ Horseman Roadmap
     - [x] Header Tag 
     - [x] Footer Tag 
     - [x] Script Tag 
-* [ ] Add CSS Lint
-* [ ] Add JS Lint
+* [x] Add CSS Lint
+* [x] Add JS Lint
 * [ ] Make documentation for backend
 
 
