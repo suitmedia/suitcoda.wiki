@@ -20,22 +20,18 @@ suitcoda Roadmap
 ----------
 
 * [x] Temporary admin template using bootstrap template
-* [ ] Group module
-    - [ ] CRUD operation
-    - [ ] Roles implementation using Cartalyst Sentinel
-* [ ] Admin module
-    - [ ] CRUD operation
-    - [ ] Login, Logout operation
-    - [ ] Create admin by php artisan command
-    - [ ] Roles implementation using Cartalyst Sentinel
+* [x] Admin module
+    - [x] CRUD operation
+    - [x] Login, Logout operation
+    - [x] Create admin by php artisan command
 * [ ] Utilize Symfony Domcrawler
 * [ ] Webcrawler module
 * [ ] Add contribution guide
 * [ ] Update readme.md
-* [ ] Add support library
-    - [ ] Illuminate HTML/Form
-    - [ ] Debugbar
-    - [ ] Captcha
+* [x] Add support library
+    - [x] Illuminate HTML/Form
+    - [x] Debugbar
+    - [x] Captcha
 
 
 1.0.0-dev2
